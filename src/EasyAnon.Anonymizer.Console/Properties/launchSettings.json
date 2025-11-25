@@ -1,0 +1,19 @@
+{
+  "profiles": {
+    "EasyAnon.Anonymizer.Console": {
+      "commandName": "Project",
+      "commandLineArgs": "--help",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    },
+    "Sample DICOM": {
+      "commandName": "Project",
+      "commandLineArgs": "--input test.dcm --output output.dcm",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
+

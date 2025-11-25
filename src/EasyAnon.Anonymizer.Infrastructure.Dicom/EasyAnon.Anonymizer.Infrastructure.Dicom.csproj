@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- Library metadata -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>EasyAnon.Anonymizer.Infrastructure.Dicom</PackageId>
+    <Description>DICOM format support for anonymization</Description>
+    <PackageTags>DICOM;Anonymization;Infrastructure</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EasyAnon.Anonymizer.Domain\EasyAnon.Anonymizer.Domain.csproj" />
+    <ProjectReference Include="..\EasyAnon.Anonymizer.Application\EasyAnon.Anonymizer.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="fo-dicom" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+  </ItemGroup>
+</Project>
+

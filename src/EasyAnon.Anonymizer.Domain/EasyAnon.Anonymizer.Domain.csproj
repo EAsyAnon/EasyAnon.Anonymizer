@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- Library metadata -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>EasyAnon.Anonymizer.Domain</PackageId>
+    <Description>Domain layer for anonymization - pure domain models and interfaces with no external dependencies</Description>
+    <PackageTags>Anonymization;Domain;DDD</PackageTags>
+  </PropertyGroup>
+
+  <!-- NO PACKAGE REFERENCES - Pure domain layer -->
+</Project>
+

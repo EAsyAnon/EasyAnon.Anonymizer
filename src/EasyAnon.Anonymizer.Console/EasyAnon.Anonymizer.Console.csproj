@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- Package as global tool -->
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>easyanon</ToolCommandName>
+    
+    <!-- Package metadata -->
+    <PackageId>EasyAnon.Anonymizer</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>EasyAnon Contributors</Authors>
+    <Company>EasyAnon</Company>
+    <Description>A robust tool for anonymizing files across multiple formats (DICOM, CSV, and more)</Description>
+    <PackageTags>Anonymization;DICOM;CSV;Data-Privacy;Open-Source</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/[YOUR-ORG]/EasyAnon.Anonymizer</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/[YOUR-ORG]/EasyAnon.Anonymizer</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EasyAnon.Anonymizer.Domain\EasyAnon.Anonymizer.Domain.csproj" />
+    <ProjectReference Include="..\EasyAnon.Anonymizer.Application\EasyAnon.Anonymizer.Application.csproj" />
+    <ProjectReference Include="..\EasyAnon.Anonymizer.Infrastructure.Dicom\EasyAnon.Anonymizer.Infrastructure.Dicom.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Configuration" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.Extensions.Logging" />
+    <PackageReference Include="Serilog" />
+    <PackageReference Include="Serilog.Extensions.Logging" />
+    <PackageReference Include="Serilog.Sinks.Console" />
+    <PackageReference Include="Serilog.Sinks.File" />
+    <PackageReference Include="Serilog.Enrichers.Thread" />
+    <PackageReference Include="Serilog.Enrichers.Environment" />
+    <PackageReference Include="Serilog.Settings.Configuration" />
+    <PackageReference Include="System.CommandLine" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
+

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- Library metadata -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>EasyAnon.Anonymizer.Application</PackageId>
+    <Description>Application layer for anonymization - business logic and orchestration</Description>
+    <PackageTags>Anonymization;Application</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EasyAnon.Anonymizer.Domain\EasyAnon.Anonymizer.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+  </ItemGroup>
+</Project>
+
